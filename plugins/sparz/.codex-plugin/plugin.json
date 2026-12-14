@@ -1,0 +1,27 @@
+{
+  "name": "sparz",
+  "version": "1.0.0",
+  "description": "SPARZ: compress and reconstruct Single Molecule Localization Microscopy image stacks from the conversation. Adds a skill that drives the local sparz and unsparz command line tools. Everything runs on your machine and needs SPARZ and FFmpeg installed.",
+  "author": {
+    "name": "Dimos Gkountaroulis, Laura Breimann, Antonios Lioutas and Lian Jiang"
+  },
+  "homepage": "https://github.com/dgound/SPARZ",
+  "repository": "https://github.com/dgound/SPARZ",
+  "license": "MIT",
+  "keywords": [
+    "sparz",
+    "smlm",
+    "microscopy",
+    "compression",
+    "ffmpeg",
+    "tiff",
+    "super-resolution"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SPARZ",
+    "shortDescription": "Compress and reconstruct SMLM microscopy stacks",
+    "developerName": "Dimos Gkountaroulis, Laura Breimann, Antonios Lioutas and Lian Jiang",
+    "websiteURL": "https://github.com/dgound/SPARZ"
+  }
+}

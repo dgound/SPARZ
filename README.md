@@ -34,7 +34,7 @@ pip install -e .
 - Linux: `sudo apt install ffmpeg`
 - Windows: install from https://ffmpeg.org/download.html
 
-### Install with an AI assistant
+### Install using an AI agent
 
 If you use Claude Code, Codex or another assistant that can run commands on
 your computer, paste this line into it:
@@ -44,14 +44,58 @@ Set up SPARZ by following https://raw.githubusercontent.com/dgound/SPARZ/main/IN
 ```
 
 The assistant checks for Python and FFmpeg, installs SPARZ into its own
-environment at `~/.sparz/venv`, and verifies the commands. In Claude Code it
-also adds the `sparz` plugin, so you can ask for compression and reconstruction
-in plain language. To add only the plugin:
+environment at `~/.sparz/venv`, and verifies the commands. The SPARZ plugin
+lets you ask Claude Code or Codex to compress and reconstruct stacks in plain
+language. The setup prompt installs the plugin automatically in Claude Code;
+for Codex, follow the plugin setup below.
+
+#### Claude Code plugin
+
+To add only the plugin:
 
 ```bash
 claude plugin marketplace add dgound/SPARZ
 claude plugin install sparz@sparz
 ```
+
+#### Codex plugin
+
+To register your local checkout as a Codex marketplace, run from the
+repository root:
+
+```bash
+codex plugin marketplace add .
+```
+
+Then install SPARZ from that marketplace in the desktop app's Plugins
+Directory and start a new conversation. Once these files are published to
+GitHub, you can also register the marketplace directly:
+
+```bash
+codex plugin marketplace add dgound/SPARZ
+```
+
+The repository includes the Codex marketplace at
+`.agents/plugins/marketplace.json` and its plugin manifest at
+`plugins/sparz/.codex-plugin/plugin.json`. Both assistants share
+`plugins/sparz/skills/sparz/SKILL.md`. See the
+[OpenAI plugin packaging guide](https://developers.openai.com/plugins/build/plugins)
+for supported clients and marketplace setup.
+
+#### Use SPARZ in either assistant
+
+With the plugin installed, try:
+
+```text
+Compress the TIFF stacks in data/ with SPARZ and report the size ratio.
+```
+
+```text
+Reconstruct the SPARZ files in output/ into a new directory.
+```
+
+The plugin supplies instructions; SPARZ and FFmpeg still need to be installed
+locally as described above.
 
 ## Quick Start
 

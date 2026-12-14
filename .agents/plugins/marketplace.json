@@ -1,0 +1,20 @@
+{
+  "name": "sparz",
+  "interface": {
+    "displayName": "SPARZ"
+  },
+  "plugins": [
+    {
+      "name": "sparz",
+      "source": {
+        "source": "local",
+        "path": "./plugins/sparz"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Science"
+    }
+  ]
+}

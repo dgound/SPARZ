@@ -1,0 +1,3 @@
+interface:
+  display_name: "SPARZ"
+  short_description: "Compress and reconstruct SMLM microscopy stacks"
