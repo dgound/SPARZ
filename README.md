@@ -34,6 +34,25 @@ pip install -e .
 - Linux: `sudo apt install ffmpeg`
 - Windows: install from https://ffmpeg.org/download.html
 
+### Install with an AI assistant
+
+If you use Claude Code, Codex or another assistant that can run commands on
+your computer, paste this line into it:
+
+```text
+Set up SPARZ by following https://raw.githubusercontent.com/dgound/SPARZ/main/INSTALL-PROMPT.md
+```
+
+The assistant checks for Python and FFmpeg, installs SPARZ into its own
+environment at `~/.sparz/venv`, and verifies the commands. In Claude Code it
+also adds the `sparz` plugin, so you can ask for compression and reconstruction
+in plain language. To add only the plugin:
+
+```bash
+claude plugin marketplace add dgound/SPARZ
+claude plugin install sparz@sparz
+```
+
 ## Quick Start
 
 ### Command Line

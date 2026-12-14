@@ -1,0 +1,30 @@
+{
+  "name": "sparz",
+  "owner": {
+    "name": "Dimos Gkountaroulis",
+    "url": "https://github.com/dgound/SPARZ"
+  },
+  "metadata": {
+    "description": "SPARZ: compress Single Molecule Localization Microscopy image stacks as video, with exact peak pixels kept in sparse sidecars.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "sparz",
+      "source": "./plugins/sparz",
+      "description": "Compress and reconstruct SMLM microscopy stacks with the SPARZ command line tools by chatting: pick a codec and level, handle biplane data, metadata and MKV packages, and verify the round trip.",
+      "version": "1.0.0",
+      "category": "science",
+      "keywords": [
+        "sparz",
+        "smlm",
+        "microscopy",
+        "compression",
+        "ffmpeg",
+        "tiff",
+        "super-resolution"
+      ],
+      "homepage": "https://github.com/dgound/SPARZ"
+    }
+  ]
+}
